@@ -2,8 +2,6 @@
 
 A collection of machine-learning experiments, now with a reproducible evaluation pipeline and an interactive inspection surface. The browser view uses **actual held-out predictions** from the labeled Titanic CSV already in this repository. It requires no API key or model download.
 
-![Experiment Observatory](docs/experiment-observatory.png)
-
 ## Run the viewer
 
 ```bash
